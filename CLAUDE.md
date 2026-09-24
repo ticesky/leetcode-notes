@@ -11,7 +11,7 @@ LeetCode 刷题笔记仓库。纯 Markdown 文档项目：无构建、无测试�
 
 ## 文件结构
 
-- 每个算法专题一个文件：`树.md`、`递归.md`、`二分查找.md`、`广度优先遍历.md`、`深度优先遍历.md`、`数组和字符串.md`；单专题单文件，禁止拆分
+- 每个算法专题一个文件：`树.md`、`递归.md`、`二分查找.md`、`广度优先遍历.md`、`深度优先遍历.md`、`数组和字符串.md`、`排序.md`；单专题单文件，禁止拆分
 - 每个专题文件以 `## 目录` 开头（手写锚点列表）；README.md 是全站索引
 - 新增题目时必须同步两处目录：所在专题文件的 `## 目录` + README.md 对应专题条目；新增专题时在 README.md 增加 `## 专题名` 小节
 - 锚点遵循 GitHub 中文标题规则：英文字母转小写、空格转连字符。示例：`杨辉三角 II` → `#杨辉三角-ii`；`二叉树中所有距离为 K 的结点` → `#二叉树中所有距离为-k-的结点`
@@ -48,7 +48,7 @@ LeetCode 刷题笔记仓库。纯 Markdown 文档项目：无构建、无测试�
 ## Git 约定
 
 - 提交信息用英文，conventional commits 格式：`feat(<scope>): add <slug或描述>`
-- scope 与专题文件对应：树→tree，深度优先遍历→dfs，广度优先遍历→bfs，二分查找→binary-search，递归→recursion，数组和字符串→array-and-string
+- scope 与专题文件对应：树→tree，深度优先遍历→dfs，广度优先遍历→bfs，二分查找→binary-search，递归→recursion，数组和字符串→array-and-string，排序→sorting
 - 可以 commit，但不要 push；push 由用户决定
 
 ## 工作流
